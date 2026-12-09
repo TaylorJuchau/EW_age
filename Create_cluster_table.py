@@ -1,4 +1,6 @@
-output_path = '/project/galaxies/tjuchau/data_files/Kiana_Cluster_Files/test_full_table.csv'
+
+raw_table = '/project/galaxies/tjuchau/data_files/Kiana_Cluster_Files/full_table_updated.csv'
+output_path = '/project/galaxies/tjuchau/data_files/Kiana_Cluster_Files/table_analysis.csv'
 import os
 os.chdir('/project/galaxies') #TJ change working directory to be the parent directory
 import glob
